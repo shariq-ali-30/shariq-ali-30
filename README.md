@@ -22,7 +22,21 @@ I enjoy writing clean, maintainable code, creating intuitive user interfaces, an
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,typescript,react,firebase,git,github,vscode" />
+### Core Web Technologies
+
+<img src="https://skillicons.dev/icons?i=html,css,js,typescript" />
+
+### Libraries & Frameworks
+
+<img src="https://skillicons.dev/icons?i=bootstrap,tailwind,react,nextjs" />
+
+### Backend & Services
+
+<img src="https://skillicons.dev/icons?i=firebase" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
 
