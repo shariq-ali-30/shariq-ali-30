@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=44CC11&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Shariq+Ali;Full+Stack+Developer+In+Progress;Building+Modern+Web+Applications" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=44CC11&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Shariq+Ali;MERN+Stack+Developer+In+Progress;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Building+Modern+Web+Applications" />
 
 </div>
 
@@ -8,11 +8,17 @@
 
 # About Me
 
-I am **Shariq Ali**, a dedicated developer with a passion for building modern, responsive, and user-focused web applications.
+I am **Shariq Ali**, a developer from **Karachi, Pakistan**, building modern, responsive and user-focused web applications with the **MERN Stack** (MongoDB, Express.js, React, Node.js).
 
-Currently on the path to becoming a **Full Stack Developer**, I have a solid foundation in frontend development and continuously expand my knowledge of modern web technologies and programming concepts.
+My strongest side is the frontend: I build reusable **React** components and clean interfaces with **Tailwind CSS**, and I use **Firebase** for authentication and data in my projects. I am now growing into a full stack developer by working with **Node.js, Express and MongoDB** to build REST APIs and connect them with React apps.
 
-I enjoy writing clean, maintainable code, creating intuitive user interfaces, and transforming ideas into reliable digital solutions through thoughtful development.
+Currently enrolled in a modern web development course, and open to **internship and Junior Frontend / MERN Developer** opportunities where I can learn from a team and contribute real work.
+
+**Currently working on:**
+
+- Building REST APIs with Node.js, Express and MongoDB
+- Next.js, Redux and Context API for state management
+- TypeScript for safer, more maintainable code
 
 ---
 
@@ -22,23 +28,33 @@ I enjoy writing clean, maintainable code, creating intuitive user interfaces, an
 
 <div align="center">
 
-### Core Web Technologies
+### Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,js,typescript" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap" />
 
-### Libraries & Frameworks
+### Backend (MERN)
 
-<img src="https://skillicons.dev/icons?i=bootstrap,tailwind,react,nextjs" />
-
-### Backend & Services
-
-<img src="https://skillicons.dev/icons?i=firebase" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" />
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
 
 </div>
+
+---
+
+# Featured Projects
+
+<br>
+
+| Project | Description | Tech Stack | Links |
+|---|---|---|---|
+| **E-commerce Store** | Responsive store with product listings, product details, Firebase authentication and shopping cart management | React, Firebase | [Code](https://github.com/shariq-ali-30/E-commerce-Store) · [Live](https://shariq-e-commerce-store.vercel.app/) |
+| **SocialSpot** | Social media app with user authentication, post creation and management, likes and image uploads | React, Firebase, Cloudinary | [Code](https://github.com/shariq-ali-30/SocialSpot) · [Live](https://shariq-socialspot.vercel.app/) |
+| **MaintainIQ** | Asset maintenance management app with Admin and Technician views, asset tracking, QR code generation and issue management | HTML, CSS, JavaScript | [Code](https://github.com/shariq-ali-30/MaintainIQ) · [Live](https://shariq-maintainiq.vercel.app/) |
+
+More of my work is on my [Portfolio](https://shariq-ali.vercel.app/).
 
 ---
 
@@ -63,6 +79,10 @@ I enjoy writing clean, maintainable code, creating intuitive user interfaces, an
 <br>
 
 <div align="center">
+
+<a href="https://shariq-ali.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-44CC11?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
 <a href="https://github.com/shariq-ali-30">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
