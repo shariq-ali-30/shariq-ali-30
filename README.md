@@ -12,8 +12,6 @@ I am **Shariq Ali**, a developer from **Karachi, Pakistan**, building modern, re
 
 My strongest side is the frontend: I build reusable **React** components and clean interfaces with **Tailwind CSS**, and I use **Firebase** for authentication and data in my projects. I am now growing into a full stack developer by working with **Node.js, Express and MongoDB** to build REST APIs and connect them with React apps.
 
-Currently enrolled in a modern web development course, and open to **internship and Junior Frontend / MERN Developer** opportunities where I can learn from a team and contribute real work.
-
 **Currently working on:**
 
 - Building REST APIs with Node.js, Express and MongoDB
