@@ -44,20 +44,6 @@ Currently enrolled in a modern web development course, and open to **internship 
 
 ---
 
-# Featured Projects
-
-<br>
-
-| Project | Description | Tech Stack | Links |
-|---|---|---|---|
-| **E-commerce Store** | Responsive store with product listings, product details, Firebase authentication and shopping cart management | React, Firebase | [Code](https://github.com/shariq-ali-30/E-commerce-Store) · [Live](https://shariq-e-commerce-store.vercel.app/) |
-| **SocialSpot** | Social media app with user authentication, post creation and management, likes and image uploads | React, Firebase, Cloudinary | [Code](https://github.com/shariq-ali-30/SocialSpot) · [Live](https://shariq-socialspot.vercel.app/) |
-| **MaintainIQ** | Asset maintenance management app with Admin and Technician views, asset tracking, QR code generation and issue management | HTML, CSS, JavaScript | [Code](https://github.com/shariq-ali-30/MaintainIQ) · [Live](https://shariq-maintainiq.vercel.app/) |
-
-More of my work is on my [Portfolio](https://shariq-ali.vercel.app/).
-
----
-
 # GitHub Statistics
 
 <br>
